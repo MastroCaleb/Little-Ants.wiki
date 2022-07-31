@@ -1,4 +1,4 @@
-# Setup for other modders
+# Setup for Other Modders
 
 **_To do this you HAVE to know how to use Block Tags._**
 
