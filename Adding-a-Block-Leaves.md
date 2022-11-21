@@ -57,7 +57,9 @@ Let's start. With this method of adding food you won't need to use my ugly ahh l
 Now, you still need to add your block to the **"#ants:food/ant_food.json"** Block Tag.
 
 Once your block is in the tag the Ant is ready to search for your food, ants still dont have a texture assigned to your food block tho.
+
 To do this you simply have to add your texture inside **"assets/ants/textures/entity/leaves"**
+
 Here you are going to name your texture like this: (modid being the namespace of the block and path being the path of the block)
 
 **"modid_path.png"**
