@@ -6,7 +6,9 @@ First of all, we need to create the variant.
 In a class of your choice, write this code with the following parameters:
 
 -String namespace: Your Mod's id (modid)
+
 -String path: The name of your variant (Please write it lower case)
+
 -TagKey<Biome> spawnBiomeTag: This is where the variant would spawn (It does NOT create a new type of Bush, it's only for the Spawn Egg)
  You can use your own biome tags or the vanilla ones from "BiomeTags"
 
