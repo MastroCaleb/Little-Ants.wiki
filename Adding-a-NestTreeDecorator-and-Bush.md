@@ -106,3 +106,7 @@ public void onInitialize() {
     Bushes.init(); //It's important that this goes after TreeDecorators.init()
 }
 ```
+
+After this, Bushes with your own Variant should be thrilling the biome you chose!
+
+If not, consider texting me on Discord (MastroCaleb#4781)
