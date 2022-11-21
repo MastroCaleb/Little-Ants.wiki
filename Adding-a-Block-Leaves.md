@@ -27,7 +27,7 @@ If for some reason you want to use a vanilla leaf for your block, add it to one 
 > * "#ants:food/vanilla/oak_leaf_food": **Ants will have the Oak Leaf in their mouth.**
 > * "#ants:food/vanilla/spruce_leaf_food": **Ants will have the Spruce Leaf in their mouth.**
 
-## Colored Leaves Tags - Colored Leaves
+### Colored Leaves Tags - Colored Leaves
 
 Colored Leaves! I know a lot of mods like to color their leaves. For now i added the colors of the Concrete (16 Colors):
 
