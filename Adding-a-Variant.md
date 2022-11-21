@@ -16,6 +16,8 @@ public static final AntVariant MY_VARIANT = AntVariant.register("modid",  "my_va
 After this, once the game is launched we will have a new Bottle Item with your Ant variant!
 We still haven't given it textures tho.
 
+# Adding Textures to the Ant and the Bottle Item
+
 `To give it the textures you are going to add them in your assets directory in: "modid/textures/my_variant_ant/my_variant_ant.png".`
 It's important that you call your directories and png file the same as the NAMESPACE and PATH of your Ant Variant, otherwise the ant won't have any texture.
 
