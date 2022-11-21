@@ -45,3 +45,64 @@ public void onInitialize() {
 }
 ```
 
+Alright, we can get back to our ExampleNestTreeDecorator class.
+
+Here we are going to fix the error by adding the following method to the class:
+
+```java
+@Override
+protected TreeDecoratorType<?> getType() {
+   //Make sure to reference the Instance of the correct decorator
+   return TreeDecorators.EXAMPLE_NEST_DECORATOR;
+}
+```
+
+With this, we should be done with the TreeDecorators.
+
+# The Bushes
+
+The bushes are unfortunately trees. So we'll need to add new trees.
+
+Lets make a new class and lets name it `Bushes`:
+
+```java
+public class Bushes {
+
+    public static final RegistryEntry<ConfiguredFeature<TreeFeatureConfig, ?>> EXAMPLE_BUSH =
+        ConfiguredFeatures.register("example_bush", Feature.TREE, new TreeFeatureConfig.Builder(
+            BlockStateProvider.of(YOUR_LOG_BLOCK),
+            new StraightTrunkPlacer(2, 0, 0),
+            BlockStateProvider.of(YOUR_LEAF_BLOCK),
+            new BlobFoliagePlacer(ConstantIntProvider.create(2), ConstantIntProvider.create(0), 1),
+            new TwoLayersFeatureSize(1, 0, 1)).decorators(Collections.singletonList(ExampleNestTreeDecorator.INSTANCE)).build()); //HERE CALL YOUR TREE DECORATOR INSTANCE
+
+    public static final RegistryEntry<PlacedFeature> EXAMPLE_CHECKED =
+            PlacedFeatures.register("example_bush_checked", EXAMPLE_BUSH,
+            PlacedFeatures.wouldSurvive(Blocks.OAK_SAPLING)); //LETS USE THE OAK SAPLING, YOU CAN USE ANY SAPLIN THO.
+        
+    public static final RegistryEntry<ConfiguredFeature<RandomFeatureConfig, ?>> EXAMPLE_SPAWN =
+        ConfiguredFeatures.register("example_bush_spawn", Feature.RANDOM_SELECTOR,
+        new RandomFeatureConfig(List.of(new RandomFeatureEntry(EXAMPLE_CHECKED, 0.5f)),
+            EXAMPLE_CHECKED));
+
+    public static final RegistryEntry<PlacedFeature> EXAMPLE_BUSH_PLACED = PlacedFeatures.register("example_bush_placed",
+        EXAMPLE_SPAWN, VegetationPlacedFeatures.modifiers(
+        PlacedFeatures.createCountExtraModifier(1, 0.0001f, 2)));
+
+    public static void init(){
+
+        BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_FOREST), //LETS MAKE IT SPAWN IN EVERY FOREST, YOU CAN CHOOSE ANY BIOME TAG HERE
+        GenerationStep.Feature.VEGETAL_DECORATION, EXAMPLE_BUSH_PLACED.getKey().get());
+
+    }
+}
+```
+Then, call `init()` method in your Mod's Main class (The one that implements ModInitializer) inside the method `onIntialize()`.
+
+```java
+@Override
+public void onInitialize() {
+    TreeDecorators.init();
+    Bushes.init(); //It's important that this goes after TreeDecorators.init()
+}
+```
