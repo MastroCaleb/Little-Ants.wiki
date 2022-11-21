@@ -9,12 +9,12 @@ The only thing that you have to do is add your block to one of the Block Tags th
 
 _(Please, use one of these and DO NOT add your blocks directly to this tag while using this method)_
 
-## Vanilla Tags - Only food (no leaf)
+### Vanilla Tags - Only food (no leaf)
 
 > * "#minecraft:leaves": **If your block is in this tag: Ants will obtain the leaf from the block, without showing anything in their mouth.**
 > * "#minecraft:saplings": **If your block is in this tag: Ants will obtain the leaf from the block, without showing anything in their mouth.**
 
-## Vanilla Tags - Vanilla Leaves
+### Vanilla Tags - Vanilla Leaves
 
 If for some reason you want to use a vanilla leaf for your block, add it to one of these:
 
