@@ -9,7 +9,9 @@ In a class of your choice, write this code with the following parameters:
  You can use your own biome tags or the vanilla ones from "BiomeTags"
 
 `
+java
 //VALUES ARE ONLY A PLACEHOLDER!!
+
 public static final AntVariant MY_VARIANT = AntVariant.register("modid",  "my_variant", BiomeTags.BIOME);
 `
 
