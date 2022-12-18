@@ -1,5 +1,3 @@
-# Setup for Other Modders
-
 ## Old Method (STILL WORKS)
 **_To do this you HAVE to know how to use Block Tags._**
 
