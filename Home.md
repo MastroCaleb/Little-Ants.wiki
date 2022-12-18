@@ -30,4 +30,6 @@ dependencies {
 }
 ```
 
+Now just use **./gradlew genSources** in the terminal to download the implementations **(REMEMBER TO SAVE AND RELOAD build.gradle)**
+
 
