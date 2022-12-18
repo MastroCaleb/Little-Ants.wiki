@@ -9,7 +9,7 @@ To make a new one we simply create a new class:
 ```java
 public class ExampleNestTreeDecorator extends AntNestTreeDecorator {
 
-    public static final ExampleNestTreeDecorator INSTANCE = new ExampleNestTreeDecorator(0.1f, AntVariant.MY_VARIANT, AntsBlocks.DIRT_ANT_NEST);
+    public static final ExampleNestTreeDecorator INSTANCE = new ExampleNestTreeDecorator(0.1f, MY_VARIANT, AntsBlocks.DIRT_ANT_NEST);
     public static final Codec<ExampleNestTreeDecorator> CODEC = Codec.unit(() -> INSTANCE);
  
     public ExampleNestTreeDecorator(float probability, AntVariant antVariant, Block nestBlock) {
