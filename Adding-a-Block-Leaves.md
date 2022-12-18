@@ -1,4 +1,4 @@
-## Old Method (STILL WORKS)
+# Old Method (STILL WORKS)
 **_To do this you HAVE to know how to use Block Tags._**
 
 For now there is a really basic third party implementation, but im working on a better one.
@@ -46,7 +46,7 @@ Colored Leaves! I know a lot of mods like to color their leaves. For now i added
 > * "#ants:food/colored/oak_white_leaf_food": **The Oak Leaf, but its White**
 > * "#ants:food/colored/oak_yellow_leaf_food": **The Oak Leaf, but its Yellow**
 
-## New Method
+# New Method
 
 **To find an example of how the texture should be look in the Code section of the Repository and find the **"assets/ants/textures/entity/leaves"** directory.**
 
