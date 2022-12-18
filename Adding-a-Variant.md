@@ -26,8 +26,8 @@ We still haven't given it textures tho.
 `To give it the textures you are going to add them in your assets directory in: "modid/textures/entity/my_variant_ant/my_variant_ant.png".`
 It's important that you call your directories and png file the same as the NAMESPACE and PATH of your Ant Variant, otherwise the ant won't have any texture.
 
-`To add the Bottle Item texture you add the png in: "modid/textures/item/my_variant_bottle".`
-`And make a new Item Model in: "modid/models/my_variant_in_a_bottle.json".`
+`To add the Bottle Item texture you add the png in: "modid/textures/item/my_variant_bottle.png".`
+`And make a new Item Model in: "modid/models/item/my_variant_in_a_bottle.json".`
 
 Again, its important you change "modid" and "my_variant" with your NAMESPACE and PATH from the variant.
 
