@@ -12,7 +12,7 @@ In a class of your choice, write this code with the following parameters:
 -TagKey<Biome> spawnBiomeTag: This is where the variant would spawn (It does NOT create a new type of Bush, it's only for the Spawn Egg)
  You can use your own biome tags or the vanilla ones from "BiomeTags"
 
--Rarity rarity: This is the rarity of the Ant. This is used only to change the spawn chance while breeding from other variants (Higher rarities easily make high rarity variants) and to change the rarity of the Ant Bottle (purely cosmetic).
+-Rarity rarity: This is the rarity of the Ant. This is used only to change the spawn chance while breeding from other variants (Higher rarities easily make high rarity variants) and to change the rarity of the Bottle Item (purely cosmetic).
 ```java
 //THE VALUES IN HERE ARE ONLY A PLACEHOLDER!!
 public static final AntVariant MY_VARIANT = AntVariant.register("modid",  "my_variant", BiomeTags.BIOME, Rarity.COMMON);
